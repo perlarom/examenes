@@ -1,0 +1,34 @@
+<section class="form-card">
+  <h2>{{ isEdit() ? 'Editar Curso' : 'Nuevo Curso' }}</h2>
+
+  <form (submit)="save($event)">
+    <label>
+      <span>Nombre</span>
+      <input type="text" [value]="form().name" (input)="update('name', $event)" required />
+    </label>
+
+    <label>
+      <span>Duración (horas)</span>
+      <input type="number" [value]="form().duration" (input)="update('duration', $event)" required />
+    </label>
+
+    <label>
+      <span>Nivel</span>
+      <select [value]="form().level" (change)="update('level', $event)">
+        @for (lvl of levels; track lvl) {
+          <option [value]="lvl">{{ lvl }}</option>
+        }
+      </select>
+    </label>
+
+    <label>
+      <span>Cuatrimestre</span>
+      <input type="number" [value]="form().cuatrimestre" (input)="update('cuatrimestre', $event)" required />
+    </label>
+
+    <div class="buttons">
+      <button type="submit" class="btn-primary">{{ isEdit() ? 'Actualizar' : 'Crear' }}</button>
+      <button type="button" class="btn-secondary" (click)="onCancel.emit()">Cancelar</button>
+    </div>
+  </form>
+</section>

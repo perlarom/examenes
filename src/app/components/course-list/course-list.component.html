@@ -1,0 +1,25 @@
+<section class="course-list">
+  <h2>Cursos Disponibles</h2>
+
+  @if (service.courses().length === 0) {
+    <p class="no-courses">No hay cursos registrados.</p>
+  } @else {
+    <ul>
+      @for (course of service.courses(); track course.id) {
+        <li class="course-item">
+          <div class="course-info">
+            <strong>{{ course.name }}</strong>
+            <span class="details">
+              ({{ course.duration }} hrs) — Nivel: {{ course.level }} — Cuatrimestre: {{ course.cuatrimestre }}
+            </span>
+          </div>
+
+          <div class="actions">
+            <button class="btn-edit" (click)="onEdit.emit(course.id)">Editar</button>
+            <button class="btn-delete" (click)="onDelete.emit(course.id)">Eliminar</button>
+          </div>
+        </li>
+      }
+    </ul>
+  }
+</section>

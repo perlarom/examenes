@@ -1,0 +1,22 @@
+<main class="container">
+  <h1>EduUTVT — Gestión de Cursos</h1>
+
+  <div class="layout">
+    <course-form
+      [editId]="editingId()"
+      (onSave)="clearEdit()"
+      (onCancel)="clearEdit()"
+    ></course-form>
+
+    <div class="list-section">
+      <course-list
+        (onEdit)="startEdit($event)"
+        (onDelete)="remove($event)"
+      ></course-list>
+
+      <div class="total-courses">
+        Total de cursos: <span>{{ service.totalCourses() }}</span>
+      </div>
+    </div>
+  </div>
+</main>
