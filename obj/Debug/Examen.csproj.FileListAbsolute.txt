@@ -1,0 +1,8 @@
+C:\Users\PerlaRomero\source\repos\Examen\Examen\bin\Debug\Examen.exe.config
+C:\Users\PerlaRomero\source\repos\Examen\Examen\bin\Debug\Examen.exe
+C:\Users\PerlaRomero\source\repos\Examen\Examen\bin\Debug\Examen.pdb
+C:\Users\PerlaRomero\source\repos\Examen\Examen\obj\Debug\Examen.csproj.AssemblyReference.cache
+C:\Users\PerlaRomero\source\repos\Examen\Examen\obj\Debug\Examen.csproj.CoreCompileInputs.cache
+C:\Users\PerlaRomero\source\repos\Examen\Examen\obj\Debug\Examen.exe
+C:\Users\PerlaRomero\source\repos\Examen\Examen\obj\Debug\Examen.pdb
+C:\Users\PerlaRomero\source\repos\Examen\Examen\obj\Debug\Examen.exe.config
